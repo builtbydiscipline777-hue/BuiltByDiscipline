@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Built By Discipline</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <h1>BUILT BY DISCIPLINE</h1>
+    <p>No motivation. No excuses. Just work.</p>
+    <a href="#mission" class="btn">Enter</a>
+  </header>
+
+  <section id="mission" class="section">
+    <h2>The Mission</h2>
+    <p>
+      Built By Discipline exists to remind you that your future is earned daily.
+      No hype. No shortcuts. Structure, consistency, and self-respect.
+    </p>
+  </section>
+
+  <section class="section dark">
+    <h2>What I Stand For</h2>
+    <ul>
+      <li>Discipline over motivation</li>
+      <li>Action over excuses</li>
+      <li>Consistency over intensity</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>Follow the Code</h2>
+    <p>
+      This is more than content. It’s a standard.
+      If you’re ready to build yourself properly, you’re in the right place.
+    </p>
+    <a class="btn" href="#">Coming Soon</a>
+  </section>
+
+  <footer>
+    <p>© 2026 BuiltByDiscipline</p>
+  </footer>
+
+</body>
+</html>
